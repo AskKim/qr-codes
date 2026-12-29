@@ -20,21 +20,14 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/qr-codes',
-  version: '0.1.0-alpha.1',
+  version: '0.1.0-alpha.2',
   moduleId: 'qr-codes',
   kind: 'panel',
   title: 'QR Codes & Barn Card Scanner Plugin',
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([
-  "@domain/carrierGenetics",
   "@domain/deepLinkRoutes",
-  "@domain/geneticsEngine",
-  "@domain/inputSanitization",
-  "@domain/models",
-  "@domain/pedigreeCalculator",
-  "@domain/syncAndExports/thermalLabelPresetTypes",
-  "@utils/useAccessibleDialog",
-  "DialogShell"
+  "@domain/syncAndExports/thermalLabelPresetTypes"
 ]),
   sourceFileCount: 4,
   sourceFiles: Object.freeze([
