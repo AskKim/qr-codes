@@ -15,8 +15,8 @@ import { Camera, Keyboard, X } from 'lucide-react';
 import React, { useCallback, useEffect, useId, useRef, useState } from 'react';
 import { useAccessibleDialog } from '@askkim/offline-pwa-engine/react/useAccessibleDialog';
 import { parseAppQrDeepLink } from '../../domain/qrCardDeepLink';
-import type { Animal, CageLocation } from '../../domain/models';
-import { DialogShell } from '../DialogShell';
+import type { Animal, CageLocation } from '@askkim/pedigree-host/domain/models';
+import { DialogShell } from '@askkim/pedigree-host/components/DialogShell';
 
 interface BarcodeDetectorLike {
   detect(source: HTMLVideoElement): Promise<Array<{ rawValue?: string }>>;

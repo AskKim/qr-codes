@@ -2,7 +2,7 @@
 
 Route-less QR card scanner modal, QR deep-link parser, QR SVG builder, and thermal barn card renderer for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.3` (Alpha V1)
 - **Module ID:** `qr-codes`
 - **Kind:** `panel`
 - **Default status:** `hidden`
@@ -22,17 +22,8 @@ Extracted verbatim under `src/plugin/` (4 file(s)). The compiled package entrypo
 
 ## Host-Supplied Dependencies (Not Yet Extracted)
 
-These imports are resolved by the host app (`AskKim/A3-5` / `AskKim/Pedigree`) during app bundling:
-
-- `@domain/carrierGenetics`
 - `@domain/deepLinkRoutes`
-- `@domain/geneticsEngine`
-- `@domain/inputSanitization`
-- `@domain/models`
-- `@domain/pedigreeCalculator`
 - `@domain/syncAndExports/thermalLabelPresetTypes`
-- `@utils/useAccessibleDialog`
-- `DialogShell`
 
 ## Workflows
 

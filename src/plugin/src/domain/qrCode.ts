@@ -16,7 +16,7 @@
  * 100% pure TypeScript with zero browser DOM (`window`, `document`) or Node imports.
  */
 
-import type { Animal, CageLocation } from './models';
+import type { Animal, CageLocation } from '@askkim/pedigree-host/domain/models';
 import {
   buildQueryDeepLink,
   computeReedSolomonRemainder,
@@ -24,7 +24,7 @@ import {
   normalizeAppBaseUrl as normalizeEngineAppBaseUrl,
   renderQrSvg as renderEngineQrSvg,
   type QrSvgOptions,
-} from '@engine/primitives/qrCodec';
+} from '@askkim/offline-pwa-engine/engine/primitives/qrCodec';
 
 export { computeReedSolomonRemainder, encodeQrMatrix, type QrSvgOptions };
 
