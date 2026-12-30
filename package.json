@@ -1,6 +1,6 @@
 {
   "name": "@askkim/qr-codes",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Route-less QR card scanner modal, QR deep-link parser, QR SVG builder, and thermal barn card renderer for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,15 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./qrCardDeepLink": {
+      "types": "./src/qrCardDeepLink.ts",
+      "import": "./src/qrCardDeepLink.ts"
+    },
+    "./qrCode": {
+      "types": "./src/qrCode.ts",
+      "import": "./src/qrCode.ts"
+    }
   },
   "files": [
     "dist",
